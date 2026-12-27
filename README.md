@@ -4,7 +4,7 @@ This repository contains the code for the project **Real-Time Anomaly Segmentati
 
 This repository was built using the base code from [AnomalySegmentation_CourseProjectBaseCode](https://github.com/shyam671/AnomalySegmentation_CourseProjectBaseCode) as a foundation. Enhancements and modifications were made to improve the functionality and adapt it to specific project requirements.
 
-For more details, refer to the [full paper](https://github.com/RonPlusSign/AnomalySegmentation/blob/main/s331998_s306027_s330519.pdf).
+For more details, refer to the [full paper](https://github.com/andrea-delli/AnomalySegmentation/blob/main/s331998_s306027_s330519.pdf).
 
 ## Visual example
 <div style="text-align: center;">
